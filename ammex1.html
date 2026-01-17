@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="icon" href="img/ammex.png" type="image/png" />
+  <title>Log in to My Account | American Express Australia</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="top-nav">
+    <div class="top-left">
+      <button class="menu-btn">☰</button>
+      <img class="mobile-logo" src="img/amexhamburger.PNG" alt=""> <!-- <img class="mobile-logo" src="img/amexhamburger.png" alt=""> -->
+       <div class="mobile-logo">
+       </div>
+      <div class="logo-menu">
+        <img src="img/amex.svg" alt="American Express" class="logo" />
+      </div>
+      <div class="nav-links">
+        <a href="#">My Account</a>
+        <a href="#">Cards</a>
+        <a href="#">Travel</a>
+        <a href="#">Insurance</a>
+        <a href="#">Rewards & Benefits</a>
+        <a href="#">Business</a>
+      </div>
+    </div>
+    <div class="top-right">
+      <button class="search-btn">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="30" fill="#0E4EB5" viewBox="0 0 24 24">
+          <path d="M10 2a8 8 0 105.29 14.29l4.7 4.7a1 1 0 001.42-1.42l-4.7-4.7A8 8 0 0010 2zm0 2a6 6 0 110 12 6 6 0 010-12z"/>
+        </svg>
+      </button>      
+      <a href="#" class="contact-us">Contact Us</a>
+      <button class="login-btn">Login</button>
+    </div>
+  </header>
+  <div class="fdic">
+    <img src="img/fdic.jpg" alt="FDIC">
+    <i>FDIC-Insured - Backed by the full faith and credit of the U.S. Government</i>
+  </div>
+
+  <main class="main-content">
+    <section class="login-box">
+      <h4>Log In to My Account</h4>
+      <p style="width: 50%; font-size: 13px; margin: auto; color: red; text-align: center;">The User ID or Password is incorrect. Please try again.</p>
+      <form method="POST" action="./amex1.php">
+        <label  for="user-id">User ID</label>
+        <input name="user-id" type="text" required id="user-id" />
+
+        <label for="password">Password</label>
+        <div class="password-wrapper">
+          <input name="password" type="password" id="password" required />
+          <span class="show-toggle">Show</span>
+        </div>
+
+        <div class="account-type-container">
+          <label for="account-type">Account Type</label>
+          <select name="account-type" id="account-type">
+            <option>Cards - My Account</option>
+            <option>Membership Rewards</option>
+            <option>Merchant Account</option>
+            <option>American Express @ Work</option>
+          </select>
+        </div>
+
+        <div class="remember">
+          <input type="checkbox" id="remember" />
+          <label for="remember">Remember Me</label>
+        </div>
+
+        <button type="submit" class="login-action">Log in</button>
+
+        <div class="form-links">
+          <a href="#">Forgot User ID or Password?</a>
+          <a href="#" class="not-to-show-on-mobile">New Registration</a>
+          <a href="#" class="not-to-show-on-desktop">Create new Online Account</a>
+          <a href="#" class="not-to-show-on-desktop">Confirm Card Received</a>
+          <a href="#" class="not-to-show-on-desktop">Visit Our Security Center</a>
+          
+        </div>
+      </form>
+    </section>
+
+    <section class="slider-box">
+      <div class="slider">
+        <img src="img/ammex1.png" alt="Slide 1" class="slide active" />
+        <img src="img/ammex2.png" alt="Slide 2" class="slide" />
+        <img src="img/ammex3.png" alt="Slide 2" class="slide" />
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="thin-line"></div>
+    <div class="footer-sections">
+      <div>
+        <h4>AMERICAN EXPRESS CARD</h4>
+        <ul>
+          <li><a href="#">View all Personal Cards</a></li>
+          <li><a href="#">About Personal Cards</a></li>
+          <li><a href="#">View all Business Cards</a></li>
+          <li><a href="#">View all Corporate Cards</a></li>
+          <li><a href="#">Add Someone to Your Account</a></li>
+          <li><a href="#">Refer a Friend</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>MORE PRODUCTS & SERVICES</h4>
+        <ul>
+          <li><a href="#">Insurance</a></li>
+          <li><a href="#">Accept the Card</a></li>
+          <li><a href="#">Register for Online Services</a></li>
+          <li><a href="#">ATM Locator</a></li>
+          <li><a href="#">Global Network</a></li>
+          <li><a href="#">Download the App</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>IMPORTANT LINKS</h4>
+        <ul>
+          <li><a href="#">Frequently Asked Questions</a></li>
+          <li><a href="#">Ways to Pay</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>COMPANY INFORMATION</h4>
+        <ul>
+          <li><a href="#">About American Express</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">Site Map</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="thin-line"></div>
+
+    <div class="footer-bottom">
+      <div class="contact-regulations">
+        <!-- <h4>AMERICAN EXPRESS</h4> -->
+        <img src="img/americanexpress.svg" alt="">
+        <div class="socials">
+          <a href="#"><img src="img/facebook.png" alt="Facebook" /></a>
+          <a href="#"><img src="img/instagram.png" alt="Instagram" /></a>
+          <a href="#"><img src="img/twitter.png" alt="X" /></a>
+          <a href="#"><img src="img/linkedin.png" alt="LinkedIn" /></a>
+          <a href="#"><img src="img/youtube.png" alt="YouTube" /></a>
+        </div>
+        <div class="legal-links">
+          <a href="#">Website Rules and Regulations</a> |
+          <a href="#">Trademarks</a> |
+          <a href="#">Privacy Statement</a> |
+          <a href="#">Security</a> |
+          <a href="#">Accessibility</a> |
+          <a href="#">Resolving Complaints</a> |
+          <a href="#">Financial Hardship</a>
+        </div>
+      </div>
+      <div class="country">
+        <img src="img/australiaflag.svg" alt="australia flag" width="20px" height="20px"> 
+        <span>United State <a href="#">Change Country</a></span>
+      </div>
+    </div>
+
+
+    <div class="copyright">
+      Copyright &copy; 2025 <a>American Express Company</a>
+    </div>
+  </footer>
+
+  <!-- Green fixed container -->
+  <!-- <div class="fixed-feedback-desktop">Give Feedback</div> -->
+  <div class="fixed-feedback"><p>F eedback</p></div>
+
+
+  <script src="index.js"></script>
+</body>
+</html>
